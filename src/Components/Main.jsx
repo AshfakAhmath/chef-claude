@@ -11,8 +11,8 @@ function Main() {
   const recipeSection = React.useRef(null);
 
   React.useEffect(() => {
-    if (recipe) {
-      recipeSection.current?.scrollIntoView({ behavior: "smooth" });
+    if (recipe && recipeSection.current != null) {
+      recipeSection.current.scrollIntoView({ behavior: "smooth" });
     }
   }, [recipe]);
 
